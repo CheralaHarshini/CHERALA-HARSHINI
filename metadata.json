@@ -1,0 +1,5 @@
+{
+  "name": "GuardianAI: Cyberbullying Detector",
+  "description": "An AI-powered tool to detect and analyze cyberbullying in text content using Gemini.",
+  "requestFramePermissions": []
+}
